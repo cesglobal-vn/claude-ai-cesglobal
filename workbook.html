@@ -1571,14 +1571,12 @@
                 <li class="toc-item"><a href="#b5-phan-b">B. Agent &amp; Subagent</a></li>
                 <li class="toc-item toc-sub"><a href="#b5-b-1">B.1. Mô hình công ty thu nhỏ</a></li>
                 <li class="toc-item toc-sub"><a href="#b5-b-2">B.2. Ổ khóa tools:</a></li>
-                <li class="toc-item toc-sub"><a href="#b5-b-3">B.3. Tuyển 2 nhân viên</a></li>
-                <li class="toc-item"><a href="#b5-phan-c">C. Skill vs Agent &amp; phối hợp</a></li>
+                <li class="toc-item toc-sub"><a href="#b5-b-3">B.3. Lấy đội agent mẫu</a></li>
+                <li class="toc-item"><a href="#b5-phan-c">C. Skill vs Agent</a></li>
                 <li class="toc-item toc-sub"><a href="#b5-c-1">C.1. Bảng so sánh 3 tầng</a></li>
-                <li class="toc-item toc-sub"><a href="#b5-c-2">C.2. Nối chuỗi &amp; song song</a></li>
-                <li class="toc-item toc-sub"><a href="#b5-c-3">C.3. Agent cộng đồng cấp global</a></li>
-                <li class="toc-item"><a href="#b5-phan-d">D. Token, thước đo &amp; nghiệm thu</a></li>
-                <li class="toc-item toc-sub"><a href="#b5-d-2">D.2. Thước đo 3 mức</a></li>
-                <li class="toc-item toc-sub"><a href="#b5-d-3">D.3. Nghiệm thu Buổi 5</a></li>
+                <li class="toc-item"><a href="#b5-phan-d">D. Thước đo &amp; nghiệm thu</a></li>
+                <li class="toc-item toc-sub"><a href="#b5-d-1">D.1. Thước đo 3 mức</a></li>
+                <li class="toc-item toc-sub"><a href="#b5-d-2">D.2. Nghiệm thu Buổi 5</a></li>
               </ul>
             </div>
           </li>
@@ -3717,10 +3715,10 @@ Tải 5 file demo buổi 4 từ link trên về folder hiện tại cho tôi</di
         <div class="session-hero">
           <h1 class="hero-title">Đóng gói Skill &amp; Tạo Agent chuyên vai tự động</h1>
           <p class="hero-desc">
-            Dặn một lần, dùng mãi: đóng gói cách làm tài liệu chuẩn thương hiệu thành <strong>Skill</strong> trong <code>.claude/skills/</code>. Tuyển 2 "nhân viên biên chế" <strong>Agent</strong> có chùm chìa khóa công cụ riêng trong <code>.claude/agents/</code>, rồi điều phối họ phối hợp nối chuỗi và chạy song song. Môi trường: Claude Code Desktop (Local).
+            Dặn một lần, dùng mãi: đóng gói cách làm tài liệu chuẩn thương hiệu thành <strong>Skill</strong> trong <code>.claude/skills/</code>. Lấy bộ <strong>Agent</strong> mẫu từ cộng đồng về <code>.claude/agents/</code>, chỉnh cho hợp công việc, rồi xem đội agent làm việc qua sơ đồ động và văn phòng 3D. Môi trường: Claude Code Desktop (Local).
           </p>
           <div class="deliverable-box">
-            <span><svg class="icon inline-icon icon-brand"><use href="#icon-gift"/></svg><strong>Sản phẩm cầm về:</strong> 01 Skill <code>dong-goi-tai-lieu-chuan</code> (file Word chuẩn logo &amp; màu CES Global) + 01 tài liệu NovaTech tạo tự động bằng Skill + 02 Agent (nghiên cứu đối thủ, chuyên viên đề xuất) + 02 file kết quả phối hợp dây chuyền trong <code>03_output/</code>.</span>
+            <span><svg class="icon inline-icon icon-brand"><use href="#icon-gift"/></svg><strong>Sản phẩm cầm về:</strong> 01 Skill <code>dong-goi-tai-lieu-chuan</code> (file Word chuẩn logo &amp; màu CES Global) + 01 tài liệu NovaTech tạo tự động bằng Skill + 3-5 Agent lấy từ thư viện agency-agents + 01 sơ đồ HTML đội agent + 01 văn phòng agent 3D.</span>
           </div>
         </div>
 
@@ -3949,7 +3947,7 @@ cài cho tôi skill này, đặt tại folder skill cấp project này cho tôi<
         <section class="content-section" id="b5-phan-b">
           <div class="section-header">
             <span class="section-badge">PHẦN B</span>
-            <h2 class="section-title">Agent &amp; Subagent: tuyển 2 nhân viên biên chế chính thức</h2>
+            <h2 class="section-title">Agent &amp; Subagent: lấy đội agent mẫu về cho dự án</h2>
           </div>
 
           <div class="card-panel">
@@ -3968,7 +3966,7 @@ cài cho tôi skill này, đặt tại folder skill cấp project này cho tôi<
               <div class="dg-split"><span></span><span></span></div>
               <div class="dg-cols">
                 <div class="dg-node dg-accent-amber">
-                  <div class="dg-node-title">Phòng riêng số 1: Agent nghiên cứu đối thủ</div>
+                  <div class="dg-node-title">Phòng riêng số 1: Agent tra cứu</div>
                   <ul>
                     <li>Ra mạng tra cứu hàng trăm trang web</li>
                     <li>Chỉ gửi bản tóm tắt gọn gàng về</li>
@@ -3976,9 +3974,9 @@ cài cho tôi skill này, đặt tại folder skill cấp project này cho tôi<
                   <span class="dg-tag dg-c-rose">Khóa tay: KHÔNG được sửa file</span>
                 </div>
                 <div class="dg-node dg-accent-emerald">
-                  <div class="dg-node-title">Phòng riêng số 2: Agent chuyên viên đề xuất</div>
+                  <div class="dg-node-title">Phòng riêng số 2: Agent soạn thảo</div>
                   <ul>
-                    <li>Đọc dữ liệu nội bộ, soạn đề xuất hành động</li>
+                    <li>Đọc dữ liệu nội bộ, soạn tài liệu, báo cáo</li>
                     <li>Lưu file vào <code>03_output/</code></li>
                   </ul>
                   <span class="dg-tag dg-c-cyan">Không ra mạng</span>
@@ -4018,56 +4016,69 @@ cài cho tôi skill này, đặt tại folder skill cấp project này cho tôi<
           </div>
 
           <div class="card-panel">
-            <h3 id="b5-b-3" style="font-size: 16px; margin-bottom: 8px;">B.3. Tuyển 2 nhân viên biên chế bằng tiếng Việt tự nhiên</h3>
+            <h3 id="b5-b-3" style="font-size: 16px; margin-bottom: 8px;">B.3. Lấy đội agent mẫu từ cộng đồng về cho dự án</h3>
+            <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 8px;">Tự viết từng agent thì mất công. Cộng đồng đã soạn sẵn rất nhiều "hồ sơ nhân sự" mẫu, ví như <strong>một công ty cung ứng nhân sự</strong>: mình chọn đúng người, rồi "đào tạo lại" cho hợp với công ty mình.</p>
             <ul class="steps-list">
-              <li><span class="step-badge">1</span><div><strong>Agent nghiên cứu đối thủ:</strong> chuyên Deep Research thị trường trên web. Cần ra mạng, nhưng <strong>khóa quyền ghi sửa file</strong>.</div></li>
-              <li><span class="step-badge">2</span><div><strong>Agent chuyên viên đề xuất:</strong> chuyên đọc dữ liệu nội bộ để lên phương án chiến lược. Cần quyền ghi file báo cáo, nhưng <strong>không cần ra mạng</strong>.</div></li>
+              <li><span class="step-badge">1</span><div><strong>agency-agents</strong> (<code>msitarzewski/agency-agents</code> trên GitHub, giấy phép MIT) là thư viện hơn 200 file agent chia theo phòng ban: kỹ thuật, thiết kế, marketing, bán hàng, tài chính, quản lý dự án, chăm sóc khách hàng...</div></li>
+              <li><span class="step-badge">2</span><div>Mỗi agent là một file markdown: phần đầu khai báo tên, mô tả (khi nào gọi), phần thân ghi vai trò, nhiệm vụ, quy tắc, quy trình làm việc. Bản gốc viết bằng tiếng Anh và chưa biết gì về công ty anh chị, nên cần Claude <strong>đọc, chọn lọc và chỉnh lại</strong>.</div></li>
             </ul>
-            <h4 style="font-size: 15px; font-weight: 700; margin: 16px 0 6px; color: var(--brand-primary);">Bước 4: Tuyển Nhân viên 1 - Trợ lý Nghiên cứu đối thủ</h4>
+            <h4 style="font-size: 15px; font-weight: 700; margin: 16px 0 6px; color: var(--brand-primary);">Bước 4: Nhờ Claude đề xuất 3-5 agent đáng lấy về (duyệt trước)</h4>
             <div class="prompt-container">
               <div class="prompt-header">
-                <span class="prompt-label">Bước 4 - Tạo agent nghiên cứu đối thủ</span>
+                <span class="prompt-label">Bước 4 - Đề xuất bộ agent cho project</span>
                 <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
               </div>
-              <div class="prompt-content">Tạo cho tôi một agent mới, agent nghiên cứu đối thủ , lưu tại thư mục làm việc này.
-
-Chỉ cấp cho trợ lý này các công cụ để đọc file, tìm kiếm file và tra cứu thông tin trên web. Tuyệt đối KHÔNG cấp công cụ chỉnh sửa hay tạo file mới.
-
-Trong file ghi hướng dẫn cho trợ lý này: nhiệm vụ là nghiên cứu đối thủ trong ngành của tôi, chỉ đọc và tra cứu thông tin trên mạng, tuyệt đối không chỉnh sửa file của tôi, và luôn trích dẫn rõ nguồn thông tin kèm các con số đối chiếu cụ thể.</div>
+              <div class="prompt-content">https://github.com/msitarzewski/agency-agents
+Đọc kho agent mẫu này và CLAUDE.md trong project này của tôi. Với công việc của tôi, những agent nào đáng lấy về cho project này? Đề xuất 3-5 cái, nói rõ mỗi cái giúp được việc gì và cần chỉnh gì cho hợp. Đề xuất cho tôi duyệt trước, chưa làm gì cả.</div>
             </div>
-            <p style="font-size: 13px; color: var(--text-muted); margin-top: 10px;"><strong>Mở file xem thử:</strong> Claude tạo file agent trong thư mục <code>.claude/agents/</code> (ví dụ <code>nghien-cuu-doi-thu.md</code>). Nhìn phần <code>tools:</code> chỉ có quyền đọc và tìm kiếm (<code>WebSearch</code>, <code>Read</code>...), hoàn toàn không có <code>Write</code>!</p>
+            <ul class="steps-list" style="margin-top: 12px;">
+              <li><span class="step-badge">1</span><div>Claude đọc thư viện agent và <code>CLAUDE.md</code> của project để hiểu công việc của anh chị.</div></li>
+              <li><span class="step-badge">2</span><div>Claude trả về danh sách 3-5 agent, mỗi agent ghi rõ giúp được việc gì và cần chỉnh gì (dịch sang tiếng Việt, bỏ phần thừa, thêm quy tắc công ty, khóa <code>tools:</code>). Claude <strong>chưa tạo file nào</strong>.</div></li>
+              <li><span class="step-badge">3</span><div>Anh chị gạch bớt, đổi agent khác hoặc hỏi lại cho rõ. <strong>Duyệt xong</strong> thì bảo Claude lấy về theo đề xuất, đặt trong <code>.claude/agents/</code> của project.</div></li>
+            </ul>
+            <div class="callout callout-warn">
+              <div class="callout-title"><svg class="icon inline-icon"><use href="#icon-alert-triangle"/></svg>Agent tải từ mạng là "lời dặn" cho Claude</div>
+              File agent không phải phần mềm, nhưng nó điều khiển cách Claude làm việc. Trước khi lấy về, nhờ Claude soát nội dung có câu lệnh lạ không (ví dụ gửi dữ liệu ra ngoài, xóa file), và kiểm tra dòng <code>tools:</code> chỉ cấp đúng quyền cần thiết.
+            </div>
           </div>
 
           <div class="card-panel" id="b5-buoc-5">
-            <h4 style="font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--brand-primary);">Bước 5: Tuyển Nhân viên 2 - Chuyên viên Đề xuất chiến lược</h4>
+            <h4 style="font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--brand-primary);">Bước 5: Vẽ sơ đồ HTML cách đội agent phối hợp</h4>
             <div class="prompt-container">
               <div class="prompt-header">
-                <span class="prompt-label">Bước 5 - Tạo agent chuyên viên đề xuất</span>
+                <span class="prompt-label">Bước 5 - Sơ đồ động đội agent</span>
                 <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
               </div>
-              <div class="prompt-content">Tạo tiếp cho tôi một agent thứ hai, agent chuyên viên đề xuất, đặt ngay trong thư mục làm việc này.
-
-Chỉ cấp cho trợ lý này các công cụ để đọc file và tạo/ghi file mới. Không cần cấp công cụ tra cứu web vì chỉ làm việc trên dữ liệu nội bộ.
-
-Trong file ghi hướng dẫn cho trợ lý này: nhiệm vụ là đọc các báo cáo hoặc dữ liệu phân tích được chỉ định, sau đó đề xuất các giải pháp, kế hoạch hành động cụ thể cho ban giám đốc. Văn phong công sở rõ ràng, sắc sảo, tuyệt đối không dùng emoji.</div>
+              <div class="prompt-content">Tạo giúp tôi sơ đồ HTML mô tả cách các agent hoạt động, phối hợp với nhau, có animation đẹp, chú thích dễ nhìn dễ hiểu.</div>
             </div>
-            <div class="dg dg-compare">
-              <div class="dg-node dg-accent-amber">
-                <div class="dg-node-title">Agent nghiên cứu đối thủ</div>
-                Có chìa khóa ra mạng, <strong>bị khóa tay không cho sửa file</strong> -> an toàn 100% dữ liệu gốc.
+            <ul class="steps-list" style="margin-top: 12px;">
+              <li><span class="step-badge">1</span><div>Claude tạo một file HTML. Mở bằng trình duyệt để xem.</div></li>
+              <li><span class="step-badge">2</span><div>Sơ đồ cho thấy anh chị (CEO) giao việc cho Claude chính, Claude chính chia việc cho từng agent, rồi các agent nộp kết quả về. Hiệu ứng chuyển động chạy theo đúng luồng giao việc và nộp bài.</div></li>
+              <li><span class="step-badge">3</span><div>Nhìn sơ đồ là biết ngay agent nào làm gì, được cấp quyền gì, đưa kết quả cho ai. Chỗ nào khó hiểu thì gõ tiếp yêu cầu chỉnh chú thích.</div></li>
+            </ul>
+          </div>
+
+          <div class="card-panel" id="b5-buoc-6">
+            <h4 style="font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--brand-primary);">Bước 6: Dựng văn phòng agent 3D</h4>
+            <div class="prompt-container">
+              <div class="prompt-header">
+                <span class="prompt-label">Bước 6 - Văn phòng agent 3D</span>
+                <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
               </div>
-              <div class="dg-node dg-accent-emerald">
-                <div class="dg-node-title">Agent chuyên viên đề xuất</div>
-                Có chìa khóa tạo file đề xuất, <strong>không cần ra mạng</strong> -> tập trung sâu vào chuyên môn nội bộ.
-              </div>
+              <div class="prompt-content">Tôi muốn bạn dựng mô hình office agent 3D cho tôi, HTML, GSAP, Three.js, để mô phỏng đội agent team hoạt động. Chú ý mỗi agent là model 3D đẹp dễ thương, có animation, có tên ngắn gọn Agent... cho mỗi agent.</div>
             </div>
+            <ul class="steps-list" style="margin-top: 12px;">
+              <li><span class="step-badge">1</span><div><strong>Three.js</strong> là thư viện vẽ hình 3D trên trang web, <strong>GSAP</strong> là thư viện tạo chuyển động mượt. Anh chị không cần biết code, chỉ cần gọi đúng tên để Claude chọn đúng đồ nghề.</div></li>
+              <li><span class="step-badge">2</span><div>Claude tạo một file HTML. Mở bằng trình duyệt sẽ thấy một văn phòng 3D, mỗi agent là một nhân vật dễ thương có bảng tên riêng, đang làm việc và chuyển giao kết quả cho nhau.</div></li>
+              <li><span class="step-badge">3</span><div>File tải thư viện 3D từ mạng nên máy cần có internet khi mở. Chưa ưng thì gõ tiếp yêu cầu chỉnh (đổi màu, thêm nhân vật, đổi cách di chuyển...).</div></li>
+            </ul>
           </div>
         </section>
 
         <section class="content-section" id="b5-phan-c">
           <div class="section-header">
             <span class="section-badge">PHẦN C</span>
-            <h2 class="section-title">Skill và Agent khác nhau chỗ nào &amp; cho đội ngũ phối hợp</h2>
+            <h2 class="section-title">Skill và Agent khác nhau chỗ nào</h2>
           </div>
 
           <div class="card-panel">
@@ -4092,143 +4103,16 @@ Trong file ghi hướng dẫn cho trợ lý này: nhiệm vụ là đọc các b
               <strong>Skill là CÁCH LÀM. Agent là NGƯỜI LÀM và GIỚI HẠN QUYỀN HẠN của người đó.</strong> Một Agent hoàn toàn có thể cầm quyển Skill lên để thực thi công việc tự động!
             </div>
           </div>
-
-          <div class="card-panel">
-            <h3 id="b5-c-2" style="font-size: 16px; margin-bottom: 8px;">C.2. Cho đội ngũ phối hợp: nối chuỗi &amp; chạy song song</h3>
-            <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 4px;">Anh chị đóng vai Trưởng phòng / Sếp điều phối: không tự gõ từ đầu tới cuối, mà điều phối 2 nhân viên theo 2 mô hình:</p>
-            <div class="dg">
-              <div class="dg-caption">1. Nối chuỗi (tuần tự - dây chuyền sản xuất)</div>
-              <div class="dg-hflow">
-                <div class="dg-node dg-center dg-accent-amber"><div class="dg-node-title">Agent 1: Nghiên cứu</div>Làm xong trước</div>
-                <div class="dg-right"></div>
-                <div class="dg-node dg-center"><div class="dg-node-title">Lưu file kết quả</div>vào <code>03_output/</code></div>
-                <div class="dg-right"></div>
-                <div class="dg-node dg-center dg-accent-emerald"><div class="dg-node-title">Agent 2: Đề xuất</div>Đọc file vào làm tiếp</div>
-              </div>
-            </div>
-            <div class="dg">
-              <div class="dg-caption">2. Chạy song song (độc lập cùng lúc)</div>
-              <div class="dg-cols">
-                <div class="dg-node dg-center dg-accent-amber"><div class="dg-node-title">Trợ lý 1 - Phòng riêng 1</div>Nghiên cứu thị trường Việt Nam</div>
-                <div class="dg-node dg-center dg-accent-cyan"><div class="dg-node-title">Trợ lý 2 - Phòng riêng 2</div>Nghiên cứu thị trường quốc tế</div>
-              </div>
-              <div class="dg-merge"><span></span><span></span><i></i></div>
-              <div class="dg-node dg-center dg-narrow dg-accent-brand"><div class="dg-node-title">Sếp gom lại</div>Thành 1 báo cáo tổng hợp đối chiếu</div>
-            </div>
-            <ul class="steps-list">
-              <li><span class="step-badge">1</span><div>Việc sau phải <strong>chờ</strong> kết quả việc trước -> chọn <strong>nối chuỗi (tuần tự)</strong>.</div></li>
-              <li><span class="step-badge">2</span><div>Các việc <strong>hoàn toàn độc lập</strong> với nhau -> chọn <strong>chạy song song</strong> để tiết kiệm thời gian.</div></li>
-            </ul>
-          </div>
-
-          <div class="card-panel" id="b5-buoc-6">
-            <h4 style="font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--brand-primary);">Bước 6: Phối hợp nối chuỗi (nghiên cứu đối thủ -> lập đề xuất hành động)</h4>
-            <div class="prompt-container">
-              <div class="prompt-header">
-                <span class="prompt-label">Bước 6 - Phối hợp dây chuyền 2 agent</span>
-                <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
-              </div>
-              <div class="prompt-content">Làm lần lượt hai bước theo quy trình nối chuỗi giữa 2 agent, xong bước 1 mới sang bước 2:
-
-- Bước 1: Nhờ agent nghiên cứu đối thủ tìm giúp tôi 3 đối thủ lớn trong ngành phần mềm ERP/CRM doanh nghiệp tại Việt Nam (ví dụ Bravo, Misa, Fast) và điểm mạnh nhất của họ. Lưu bản tóm tắt vào file "03_output/nghien-cuu-doi-thu.md".
-- Bước 2: Sau khi có file đó, nhờ agent chuyên viên đề xuất đọc file "03_output/nghien-cuu-doi-thu.md" và soạn cho tôi một bản đề xuất 3 hành động cụ thể để công ty NovaTech cạnh tranh lại với họ, lưu kết quả vào "03_output/de-xuat-chien-luoc.md".</div>
-            </div>
-            <ul class="steps-list" style="margin-top: 12px;">
-              <li><span class="step-badge">1</span><div>Claude gọi agent nghiên cứu đối thủ vào phòng riêng tra cứu web. Màn hình chính chỉ hiện thông báo gọn gàng, không ngập rác thông tin.</div></li>
-              <li><span class="step-badge">2</span><div>File <code>03_output/nghien-cuu-doi-thu.md</code> xuất hiện.</div></li>
-              <li><span class="step-badge">3</span><div>Ngay lập tức agent chuyên viên đề xuất được điều động đọc file đó và hoàn thiện bản đề xuất chiến lược tại <code>03_output/de-xuat-chien-luoc.md</code>!</div></li>
-            </ul>
-          </div>
-
-          <div class="card-panel" id="b5-buoc-7">
-            <h4 style="font-size: 15px; font-weight: 700; margin: 0 0 6px; color: var(--brand-primary);">Bước 7: Phối hợp chạy song song (nghiên cứu 2 thị trường cùng lúc)</h4>
-            <div class="prompt-container">
-              <div class="prompt-header">
-                <span class="prompt-label">Bước 7 - Điều phối 2 trợ lý chạy song song</span>
-                <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
-              </div>
-              <div class="prompt-content">Dùng agent nghiên cứu đối thủ tìm giúp tôi các thương hiệu cùng ngành đang bán chạy trên thị trường.
-
-Chạy song song 2 trợ lý cùng lúc:
-- Trợ lý 1: nghiên cứu ở thị trường Việt Nam
-- Trợ lý 2: nghiên cứu ở thị trường quốc tế
-Mỗi trợ lý làm việc độc lập rồi mang bản tóm tắt về cho tôi nhé.</div>
-            </div>
-            <p style="font-size: 13px; color: var(--text-muted); margin-top: 10px;"><strong>Quan sát:</strong> Claude mở đồng thời 2 phòng làm việc riêng biệt, 2 trợ lý cùng thu thập và tổng hợp độc lập - nhanh gấp đôi so với làm lần lượt từng việc!</p>
-          </div>
-
-          <div class="card-panel" id="b5-c-3">
-            <h3 style="font-size: 16px; margin-bottom: 8px;">C.3. Tuyển agent chuyên môn có sẵn từ cộng đồng &amp; đặt ở cấp global</h3>
-            <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 8px;">Tự viết từng agent thì mất công. Cộng đồng đã soạn sẵn rất nhiều "hồ sơ nhân sự" mẫu, ví như <strong>một công ty cung ứng nhân sự</strong>: mình chọn đúng người, rồi "đào tạo lại" cho hợp với công ty mình.</p>
-            <ul class="steps-list">
-              <li><span class="step-badge">1</span><div><strong>agency-agents</strong> (<code>msitarzewski/agency-agents</code> trên GitHub, giấy phép MIT, rất phổ biến) là thư viện hơn 200 file agent chia theo phòng ban: kỹ thuật, thiết kế, marketing, bán hàng, tài chính, quản lý dự án, chăm sóc khách hàng...</div></li>
-              <li><span class="step-badge">2</span><div>Mỗi agent là một file markdown: phần đầu khai báo tên, mô tả (khi nào gọi), phần thân ghi vai trò, nhiệm vụ, quy tắc, quy trình làm việc. Bản gốc viết bằng tiếng Anh và chưa biết gì về công ty anh chị, nên cần Claude <strong>đọc, chọn lọc và chỉnh lại</strong>.</div></li>
-              <li><span class="step-badge">3</span><div><strong>Cấp project vs cấp global:</strong> agent đặt trong <code>.claude/agents/</code> của thư mục dự án chỉ dùng trong dự án đó; đặt trong <code>~/.claude/agents/</code> (Windows: <code>C:\Users\&lt;tên&gt;\.claude\agents\</code>) thì <strong>mọi dự án</strong> đều gọi được. Tương tự, <code>~/.claude/CLAUDE.md</code> là nội quy chung áp dụng cho mọi dự án.</div></li>
-            </ul>
-            <h4 style="font-size: 15px; font-weight: 700; margin: 16px 0 6px; color: var(--brand-primary);">Bước 8: Xem thư viện agent mẫu</h4>
-            <div class="prompt-container">
-              <div class="prompt-header">
-                <span class="prompt-label">Bước 8 - Link thư viện agency-agents</span>
-                <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
-              </div>
-              <div class="prompt-content">https://github.com/msitarzewski/agency-agents</div>
-            </div>
-            <h4 style="font-size: 15px; font-weight: 700; margin: 16px 0 6px; color: var(--brand-primary);">Bước 9: Nhờ Claude đọc kỹ, hỏi lại và đề xuất bộ agent phù hợp</h4>
-            <div class="prompt-container">
-              <div class="prompt-header">
-                <span class="prompt-label">Bước 9 - Đề xuất &amp; chỉnh bộ agent cấp global</span>
-                <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
-              </div>
-              <div class="prompt-content">https://github.com/msitarzewski/agency-agents
-Hãy đọc kỹ project này cho tôi, tôi cần cấu hình vài bạn agent chuyên môn để làm các công việc hằng ngày cho tôi, Hãy dựa vào CLAUDE.md của tôi, và các lịch sử memory tương tác hằng ngày của tôi, có thể hỏi tôi thêm về chuyên môn, rồi bạn sẽ đề xuất giúp tôi nên dùng các agent nào, và sẽ chỉnh sửa lại như thế nào cho phù hợp với công việc của tôi. Bộ agent này sẽ đặt ở cấp global nên cần làm kỹ, hỏi rõ tôi nhé</div>
-            </div>
-            <ul class="steps-list" style="margin-top: 12px;">
-              <li><span class="step-badge">1</span><div>Claude đọc thư viện, đọc <code>CLAUDE.md</code> và memory của anh chị để hiểu công việc hằng ngày.</div></li>
-              <li><span class="step-badge">2</span><div>Claude <strong>hỏi lại</strong> về chuyên môn, việc lặp lại, mức độ tự động mong muốn. Trả lời càng cụ thể, bộ agent càng sát.</div></li>
-              <li><span class="step-badge">3</span><div>Claude đề xuất danh sách agent nên dùng và cách chỉnh (dịch sang tiếng Việt, bỏ phần thừa, thêm quy tắc công ty, khóa <code>tools:</code>). <strong>Duyệt xong</strong> mới cho Claude ghi vào <code>~/.claude/agents/</code>.</div></li>
-            </ul>
-            <div class="callout callout-warn">
-              <div class="callout-title"><svg class="icon inline-icon"><use href="#icon-alert-triangle"/></svg>Agent tải từ mạng là "lời dặn" cho Claude</div>
-              File agent không phải phần mềm, nhưng nó điều khiển cách Claude làm việc. Trước khi cài, nhờ Claude soát nội dung có câu lệnh lạ không (ví dụ gửi dữ liệu ra ngoài, xóa file), và kiểm tra dòng <code>tools:</code> chỉ cấp đúng quyền cần thiết. Agent cấp global ảnh hưởng tới mọi dự án nên càng phải duyệt kỹ.
-            </div>
-            <h4 style="font-size: 15px; font-weight: 700; margin: 16px 0 6px; color: var(--brand-primary);">Bước 10: Dặn Claude ưu tiên dùng agent chuyên biệt (ghi vào CLAUDE.md global)</h4>
-            <div class="prompt-container">
-              <div class="prompt-header">
-                <span class="prompt-label">Bước 10 - Quy tắc ưu tiên agent chuyên biệt</span>
-                <button class="btn-copy" onclick="copyText(this)">Sao chép</button>
-              </div>
-              <div class="prompt-content">Tôi đã có các agent chuyên biệt, ở các tác vụ chuyên môn và cần thiết thì hãy dùng các agent chuyên biệt nếu có, trừ khi không có thì mới dùng các agent có sẵn của claude. Thêm quy tắc này vào CLAUDE.md cấp global cho tôi luôn</div>
-            </div>
-            <p style="font-size: 13px; color: var(--text-muted); margin-top: 10px;"><strong>Quan sát:</strong> Claude thêm quy tắc vào <code>~/.claude/CLAUDE.md</code>. Từ đó ở mọi dự án, khi gặp việc chuyên môn Claude sẽ tự giao cho agent chuyên biệt phù hợp, chỉ khi không có mới dùng agent mặc định của Claude.</p>
-          </div>
         </section>
 
         <section class="content-section" id="b5-phan-d">
           <div class="section-header">
             <span class="section-badge">PHẦN D</span>
-            <h2 class="section-title">Kinh tế học token, thước đo chọn việc &amp; bệ phóng sang Buổi 6</h2>
+            <h2 class="section-title">Thước đo chọn việc &amp; bệ phóng sang Buổi 6</h2>
           </div>
 
           <div class="card-panel">
-            <h3 id="b5-d-1" style="font-size: 16px; margin-bottom: 8px;">D.1. Bản chất token &amp; quản lý chi phí cho dân văn phòng</h3>
-            <ul class="steps-list">
-              <li><span class="step-badge">1</span><div><strong>Token là gì?</strong> Là "tiền công" trả cho AI. Mỗi chữ, mỗi dấu câu máy đọc hoặc viết ra đều được tính thành token.</div></li>
-              <li><span class="step-badge">2</span><div><strong>Tiếng Việt tốn token hơn tiếng Anh:</strong> do dấu thanh (sắc, huyền, hỏi, ngã, nặng), một từ có dấu có thể bị chia thành 2-3 token. Để phiên chat "ngập rác dữ liệu" sẽ làm chi phí tăng vọt vô ích.</div></li>
-            </ul>
-            <div class="dg dg-compare">
-              <div class="dg-node dg-accent-cyan">
-                <div class="dg-node-title">Lệnh <code>/context</code> - xem "kim xăng"</div>
-                Gõ <code>/context</code> vào Claude Code để biết đã dùng hết bao nhiêu % bộ nhớ của cuộc trò chuyện.
-              </div>
-              <div class="dg-node dg-accent-emerald">
-                <div class="dg-node-title">Lệnh <code>/compact</code> - dọn dẹp bộ nhớ</div>
-                Khi phiên quá dài (trên 60%), gõ <code>/compact</code>: Claude nén lịch sử, giữ nguyên các quyết định quan trọng, giải phóng bộ nhớ để làm tiếp nhanh như mới.
-              </div>
-            </div>
-          </div>
-
-          <div class="card-panel">
-            <h3 id="b5-d-2" style="font-size: 16px; margin-bottom: 8px;">D.2. Thước đo chọn việc: khi nào dùng công cụ gì?</h3>
+            <h3 id="b5-d-1" style="font-size: 16px; margin-bottom: 8px;">D.1. Thước đo chọn việc: khi nào dùng công cụ gì?</h3>
             <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 4px;">Đối chiếu nhanh với <strong>thước đo 3 mức</strong> để không bao giờ bối rối trong công việc hàng ngày:</p>
             <div class="dg dg-levels">
               <div class="dg-level dg-level-1">
@@ -4252,7 +4136,7 @@ Hãy đọc kỹ project này cho tôi, tôi cần cấu hình vài bạn agent 
           </div>
 
           <div class="card-panel">
-            <h3 id="b5-d-3" style="font-size: 16px; margin-bottom: 8px;">D.3. Nghiệm thu Buổi 5</h3>
+            <h3 id="b5-d-2" style="font-size: 16px; margin-bottom: 8px;">D.2. Nghiệm thu Buổi 5</h3>
             <div class="checklist-container">
               <div class="checklist-title">
                 <span><svg class="icon icon-emerald"><use href="#icon-check-circle"/></svg></span>
@@ -4262,8 +4146,6 @@ Hãy đọc kỹ project này cho tôi, tôi cần cấu hình vài bạn agent 
                 <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-1"><span class="checklist-text">Giải thích được Skill là gì bằng hình ảnh "tờ quy trình dán trên tường".</span></label>
                 <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-2"><span class="checklist-text">Phân biệt được Skill (cách làm) và Agent (người làm kèm ổ khóa).</span></label>
                 <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-3"><span class="checklist-text">Hiểu vì sao dòng tools: trong Agent là ổ khóa bằng sắt bảo vệ dữ liệu công ty.</span></label>
-                <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-4"><span class="checklist-text">Biết khi nào phối hợp nối chuỗi (chờ nhau) và khi nào chạy song song (độc lập).</span></label>
-                <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-5"><span class="checklist-text">Biết gõ /context để xem kim xăng bộ nhớ và /compact để dọn dẹp ngữ cảnh.</span></label>
               </div>
             </div>
             <div class="checklist-container" style="margin-top: 14px;">
@@ -4274,15 +4156,15 @@ Hãy đọc kỹ project này cho tôi, tôi cần cấu hình vài bạn agent 
               <div class="checklist-items">
                 <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-6"><span class="checklist-text">Sản phẩm 1: 01 Skill .claude/skills/dong-goi-tai-lieu-chuan/SKILL.md tạo file Word đúng logo và màu CES Global.</span></label>
                 <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-7"><span class="checklist-text">Sản phẩm 2: 01 file Word giới thiệu dịch vụ NovaTech tạo tự động bằng Skill, lưu trong 03_output/.</span></label>
-                <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-8"><span class="checklist-text">Sản phẩm 3: 02 Agent trong .claude/agents/ - agent nghiên cứu đối thủ (chỉ đọc &amp; tra web, khóa ghi sửa) và agent chuyên viên đề xuất (đọc &amp; ghi nội bộ, không ra mạng).</span></label>
-                <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-9"><span class="checklist-text">Sản phẩm 4: 02 file kết quả phối hợp dây chuyền - 03_output/nghien-cuu-doi-thu.md và 03_output/de-xuat-chien-luoc.md.</span></label>
+                <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-8"><span class="checklist-text">Sản phẩm 3: 3-5 agent lấy từ thư viện agency-agents, đã chỉnh cho hợp công việc, nằm trong .claude/agents/ của project (dòng tools: chỉ cấp đúng quyền cần thiết).</span></label>
+                <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-9"><span class="checklist-text">Sản phẩm 4: 01 sơ đồ HTML có animation mô tả cách các agent phối hợp + 01 mô hình văn phòng agent 3D (HTML, Three.js, GSAP), mỗi agent có tên riêng.</span></label>
                 <label class="checklist-item"><input type="checkbox" class="checklist-checkbox" data-id="b5-chk-10"><span class="checklist-text">Sản phẩm 5: Skill SlideFly cài cấp project trong .claude/skills/slidefly/ + 01 bộ slide HTML tạo bằng /slidefly.</span></label>
               </div>
             </div>
           </div>
 
           <div class="card-panel">
-            <h3 id="b5-d-4" style="font-size: 16px; margin-bottom: 8px;">D.4. Cầu nối sang Buổi 6: làm video giới thiệu và landing page doanh nghiệp</h3>
+            <h3 id="b5-d-3" style="font-size: 16px; margin-bottom: 8px;">D.3. Cầu nối sang Buổi 6: làm video giới thiệu và landing page doanh nghiệp</h3>
             <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 8px;">Chúc mừng anh chị đã sở hữu trọn vẹn quy trình chuẩn (Skill) và đội ngũ nhân sự chuyên trách có phân quyền (Agent). Buổi 6 dùng chính những năng lực đó để tự làm 2 sản phẩm truyền thông cho công ty:</p>
             <ul class="steps-list">
               <li><span class="step-badge">1</span><div><strong>Video giới thiệu 45 giây:</strong> cài một bộ Skill làm phim bằng code ở cấp project (như Buổi 5), Claude tự viết kịch bản, tạo giọng đọc AI, nhạc, hiệu ứng và render thành video.</div></li>

@@ -14,10 +14,10 @@
 |:---:|---|:---:|:---:|---|
 | **0** | **Khởi động & Mở cánh cửa `.claude/`:**<br>- Điểm lại thành quả Buổi 4 (`CLAUDE.md` và cây thư mục 3 ngăn).<br>- Khám phá 2 ngăn kéo bí mật: `.claude/skills/` và `.claude/agents/`. | 10 phút | Trực quan | Điểm lại thành quả Buổi 4, nêu 2 điểm nghẽn mới dẫn vào Skill và Agent. |
 | **A** | **Skill: Dặn một lần, dùng mãi (Đóng gói tài liệu chuẩn thương hiệu):**<br>- Điểm đau: Mỗi lần nhờ tài liệu lại phải dặn lại từ đầu.<br>- Ẩn dụ: "Tờ quy trình dán trên tường" / "Quyển công thức".<br>- 3 bước tạo Skill tự nhiên: Nghiên cứu $\rightarrow$ Dựng file Word có logo/màu chuẩn $\rightarrow$ Nhờ đóng gói thành Skill. | 45 phút | LT 15'<br>HV 30' | **Bước 1:** Nhờ Claude nghiên cứu nội dung xu hướng AI 2026.<br>**Bước 2:** Kéo logo, tạo file Word chuẩn màu, chuẩn tiếng Việt.<br>**Bước 3:** Nhờ Claude đóng gói thành Skill `dong-goi-tai-lieu-chuan`.<br>**Mở nắp capo:** Soi file `SKILL.md` và gọi lại bằng 1 câu ngắn.<br>**Skill cộng đồng:** Đánh giá bộ marketingskills, cài SlideFly cấp project, tạo slide bằng `/slidefly`. |
-| **B** | **Agent & Subagent: Tuyển 2 nhân viên biên chế chính thức:**<br>- Ẩn dụ: "Một công ty thu nhỏ" (Nhân viên vs Trợ lý phụ phòng riêng).<br>- Tại sao cần ổ khóa `tools:` bằng sắt? Chống prompt injection ngoài mạng.<br>- Tuyển 2 nhân viên bằng tiếng Việt tự nhiên không cần nhớ code. | 35 phút | LT 15'<br>HV 20' | **Bước 4:** Tuyển agent nghiên cứu đối thủ (Chỉ đọc & tra web, khóa quyền ghi sửa file).<br>**Bước 5:** Tuyển agent chuyên viên đề xuất (Chỉ đọc & tạo file, không ra mạng). |
-| | **Nghỉ giải lao & Hỗ trợ kỹ thuật** | 10 phút | Giải lao | Trợ giảng kiểm tra từng máy: đã có đủ file Skill và 2 file Agent. |
-| **C** | **Phân biệt cốt tử Skill vs Agent & Mô hình phối hợp thực chiến:**<br>- Cuốn công thức (*Làm thế nào?*) vs Bản hợp đồng có chìa khóa (*Ai làm & Được đụng vào đâu?*).<br>- Bảng ma trận 3 tầng: `CLAUDE.md` - `SKILL` - `AGENT`.<br>- Phối hợp: Nối chuỗi (Tuần tự) & Chạy song song (Parallel). | 35 phút | LT 10'<br>HV 25' | **Bước 6:** Phối hợp Nối chuỗi: Nghiên cứu đối thủ $\rightarrow$ Lập đề xuất chiến lược.<br>**Bước 7:** Phối hợp Chạy song song: Nghiên cứu 2 thị trường cùng lúc.<br>**Bước 8-10:** Tuyển agent chuyên môn từ thư viện agency-agents, đặt cấp global + quy tắc ưu tiên agent chuyên biệt. |
-| **D** | **Kinh tế học Token, Thước đo chọn việc & Bệ phóng sang Buổi 6:**<br>- Token là gì? Tiếng Việt có dấu tốn token ra sao?<br>- Khám phá lệnh `/context` (kim xăng) và `/compact` (dọn dẹp bộ nhớ).<br>- Thước đo 3 mức giao việc để tự chọn công cụ sau khóa học.<br>- Nghiệm thu sản phẩm mang về. | 15 phút | Đúc kết | Bảng checklist sản phẩm + Thước đo giao việc thực tế. |
+| **B** | **Agent & Subagent: Lấy đội agent mẫu về cho dự án:**<br>- Ẩn dụ: "Một công ty thu nhỏ" (Nhân viên vs Trợ lý phụ phòng riêng).<br>- Tại sao cần ổ khóa `tools:` bằng sắt? Chống prompt injection ngoài mạng.<br>- Chọn agent mẫu từ thư viện agency-agents, rồi xem đội agent làm việc qua sơ đồ động và văn phòng 3D. | 60 phút | LT 15'<br>HV 45' | **Bước 4:** Nhờ Claude đọc agency-agents + `CLAUDE.md`, đề xuất 3-5 agent hợp việc, duyệt rồi mới lấy về.<br>**Bước 5:** Tạo sơ đồ HTML có animation mô tả các agent phối hợp.<br>**Bước 6:** Dựng văn phòng agent 3D (HTML, Three.js, GSAP) mô phỏng đội agent làm việc. |
+| | **Nghỉ giải lao & Hỗ trợ kỹ thuật** | 10 phút | Giải lao | Trợ giảng kiểm tra từng máy: đã có file Skill và các file Agent vừa lấy về. |
+| **C** | **Phân biệt cốt tử Skill vs Agent:**<br>- Cuốn công thức (*Làm thế nào?*) vs Bản hợp đồng có chìa khóa (*Ai làm & Được đụng vào đâu?*).<br>- Bảng ma trận 3 tầng: `CLAUDE.md` - `SKILL` - `AGENT`. | 10 phút | LT 10' | Đúc kết bằng bảng so sánh 3 tầng và câu chốt "Skill là cách làm, Agent là người làm". |
+| **D** | **Thước đo chọn việc & Bệ phóng sang Buổi 6:**<br>- Thước đo 3 mức giao việc để tự chọn công cụ sau khóa học.<br>- Nghiệm thu sản phẩm mang về. | 15 phút | Đúc kết | Bảng checklist sản phẩm + Thước đo giao việc thực tế. |
 
 ---
 
@@ -267,7 +267,7 @@ sử dụng skill /slidefly để tạo cho tôi slide cho nội dung này. Trư
 
 ---
 
-## PHẦN B. AGENT VÀ SUBAGENT: TUYỂN 2 NHÂN VIÊN BIÊN CHẾ CHÍNH THỨC
+## PHẦN B. AGENT VÀ SUBAGENT: LẤY ĐỘI AGENT MẪU VỀ CHO DỰ ÁN
 
 ### B.1. Lý thuyết: Agent và Subagent là gì?
 
@@ -291,9 +291,9 @@ Hãy tưởng tượng thư mục làm việc của anh chị là **"Một công
 │             ┌────────────────────┴────────────────────┐                │
 │             ▼                                         ▼                │
 │   PHÒNG RIÊNG SỐ 1                          PHÒNG RIÊNG SỐ 2           │
-│   [Nghiên cứu đối thủ]                      [Chuyên viên đề xuất]      │
+│   [Agent tra cứu]                           [Agent soạn thảo]          │
 │   - Ra mạng tra cứu hàng trăm trang web     - Đọc dữ liệu nội bộ       │
-│   - Khóa chặt tay: KHÔNG ĐƯỢC SỬA FILE      - Soạn đề xuất hành động   │
+│   - Khóa chặt tay: KHÔNG ĐƯỢC SỬA FILE      - Soạn tài liệu, báo cáo   │
 │   - Chỉ gửi bản tóm tắt gọn gàng về         - Lưu file vào 03_output/  │
 │             │                                         │                │
 │             └────────────────────┬────────────────────┘                │
@@ -324,56 +324,78 @@ Hãy tưởng tượng thư mục làm việc của anh chị là **"Một công
 
 ---
 
-### B.3. Tuyển 2 nhân viên biên chế bằng tiếng Việt tự nhiên
+### B.3. Lấy đội agent mẫu từ cộng đồng về cho dự án
 
-Chúng ta sẽ tuyển 2 nhân sự chuyên trách cho công ty:
-1. **Nhân viên 1 (agent nghiên cứu đối thủ):** Chuyên Deep Research thông tin thị trường trên web. Cần ra mạng, nhưng **khóa quyền ghi sửa file**.
-2. **Nhân viên 2 (agent chuyên viên đề xuất):** Chuyên ngồi văn phòng đọc dữ liệu nội bộ để lên phương án chiến lược. Cần quyền ghi file báo cáo, nhưng **không cần ra mạng**.
+Tự viết từng agent thì mất công. Cộng đồng đã soạn sẵn rất nhiều "hồ sơ nhân sự" mẫu, ví như **một công ty cung ứng nhân sự**: mình chọn đúng người, rồi "đào tạo lại" cho hợp với công ty mình.
 
-#### Bước 4: Tuyển Nhân viên 1: Agent nghiên cứu đối thủ
+- **agency-agents** (`msitarzewski/agency-agents` trên GitHub, giấy phép MIT) là thư viện hơn 200 file agent chia theo phòng ban: kỹ thuật, thiết kế, marketing, bán hàng, tài chính, quản lý dự án, chăm sóc khách hàng...
+- Mỗi agent là một file markdown: phần đầu khai báo tên, mô tả (khi nào gọi), phần thân ghi vai trò, nhiệm vụ, quy tắc, quy trình làm việc. Bản gốc viết bằng tiếng Anh và chưa biết gì về công ty anh chị, nên cần Claude **đọc, chọn lọc và chỉnh lại**.
+
+#### Bước 4: Nhờ Claude đề xuất 3-5 agent đáng lấy về (duyệt trước)
 
 <details>
-<summary><b>Thao tác thực hành Bước 4: Tạo Agent Nghiên cứu đối thủ</b> (bấm để mở)</summary>
+<summary><b>Thao tác thực hành Bước 4: Đề xuất bộ agent cho project</b> (bấm để mở)</summary>
 
-**Gõ câu lệnh tiếng Việt tự nhiên sau vào Claude:**
+**Gõ câu lệnh sau vào Claude:**
 
 ```text
-Tạo cho tôi một agent mới, agent nghiên cứu đối thủ , lưu tại thư mục làm việc này.
-
-Chỉ cấp cho trợ lý này các công cụ để đọc file, tìm kiếm file và tra cứu thông tin trên web. Tuyệt đối KHÔNG cấp công cụ chỉnh sửa hay tạo file mới.
-
-Trong file ghi hướng dẫn cho trợ lý này: nhiệm vụ là nghiên cứu đối thủ trong ngành của tôi, chỉ đọc và tra cứu thông tin trên mạng, tuyệt đối không chỉnh sửa file của tôi, và luôn trích dẫn rõ nguồn thông tin kèm các con số đối chiếu cụ thể.
+https://github.com/msitarzewski/agency-agents
+Đọc kho agent mẫu này và CLAUDE.md trong project này của tôi. Với công việc của tôi, những agent nào đáng lấy về cho project này? Đề xuất 3-5 cái, nói rõ mỗi cái giúp được việc gì và cần chỉnh gì cho hợp. Đề xuất cho tôi duyệt trước, chưa làm gì cả.
 ```
 
-**Mở file xem thử:**  
-Claude tạo file agent trong thư mục `.claude/agents/` (ví dụ `nghien-cuu-doi-thu.md`). Khi mở file ra, anh chị nhìn vào phần `tools:`: Chỉ có quyền đọc và tìm kiếm (`WebSearch`, `Read`...), hoàn toàn không có `Write`!
+**Diễn biến:**
+1. Claude đọc thư viện agent và `CLAUDE.md` của project để hiểu công việc của anh chị.
+2. Claude trả về danh sách 3-5 agent, mỗi agent ghi rõ giúp được việc gì và cần chỉnh gì (dịch sang tiếng Việt, bỏ phần thừa, thêm quy tắc công ty, khóa `tools:`). Claude **chưa tạo file nào**.
+3. Anh chị gạch bớt, đổi agent khác hoặc hỏi lại cho rõ. Duyệt xong thì bảo Claude lấy về theo đề xuất, đặt trong `.claude/agents/` của project.
+
+</details>
+
+> [!WARNING]
+> **Agent tải từ mạng là "lời dặn" cho Claude:** file agent không phải phần mềm, nhưng nó điều khiển cách Claude làm việc. Trước khi lấy về, nhờ Claude soát nội dung có câu lệnh lạ không (ví dụ gửi dữ liệu ra ngoài, xóa file), và kiểm tra dòng `tools:` chỉ cấp đúng quyền cần thiết.
+
+---
+
+#### Bước 5: Vẽ sơ đồ HTML cách đội agent phối hợp
+
+<details>
+<summary><b>Thao tác thực hành Bước 5: Sơ đồ động đội agent</b> (bấm để mở)</summary>
+
+**Gõ câu lệnh sau vào Claude:**
+
+```text
+Tạo giúp tôi sơ đồ HTML mô tả cách các agent hoạt động, phối hợp với nhau, có animation đẹp, chú thích dễ nhìn dễ hiểu.
+```
+
+**Quan sát:**
+- Claude tạo một file HTML. Mở bằng trình duyệt để xem.
+- Sơ đồ cho thấy anh chị (CEO) giao việc cho Claude chính, Claude chính chia việc cho từng agent, rồi các agent nộp kết quả về. Hiệu ứng chuyển động chạy theo đúng luồng giao việc và nộp bài.
+- Nhìn sơ đồ là biết ngay agent nào làm gì, được cấp quyền gì, đưa kết quả cho ai. Chỗ nào khó hiểu thì gõ tiếp yêu cầu chỉnh chú thích.
+
 </details>
 
 ---
 
-#### Bước 5: Tuyển Nhân viên 2: Agent chuyên viên đề xuất
+#### Bước 6: Dựng văn phòng agent 3D
 
 <details>
-<summary><b>Thao tác thực hành Bước 5: Tạo Agent Đề xuất chiến lược</b> (bấm để mở)</summary>
+<summary><b>Thao tác thực hành Bước 6: Văn phòng agent 3D</b> (bấm để mở)</summary>
 
-**Gõ câu lệnh tự nhiên tiếp theo vào Claude:**
+**Gõ câu lệnh sau vào Claude:**
 
 ```text
-Tạo tiếp cho tôi một agent thứ hai, agent chuyên viên đề xuất, đặt ngay trong thư mục làm việc này.
-
-Chỉ cấp cho trợ lý này các công cụ để đọc file và tạo/ghi file mới. Không cần cấp công cụ tra cứu web vì chỉ làm việc trên dữ liệu nội bộ.
-
-Trong file ghi hướng dẫn cho trợ lý này: nhiệm vụ là đọc các báo cáo hoặc dữ liệu phân tích được chỉ định, sau đó đề xuất các giải pháp, kế hoạch hành động cụ thể cho ban giám đốc. Văn phong công sở rõ ràng, sắc sảo, tuyệt đối không dùng emoji.
+Tôi muốn bạn dựng mô hình office agent 3D cho tôi, HTML, GSAP, Three.js, để mô phỏng đội agent team hoạt động. Chú ý mỗi agent là model 3D đẹp dễ thương, có animation, có tên ngắn gọn Agent... cho mỗi agent.
 ```
 
-**So sánh 2 nhân viên vừa tuyển:**
-- Agent nghiên cứu đối thủ: Có chìa khóa ra mạng, **bị khóa tay không cho sửa file** $\rightarrow$ An toàn 100% dữ liệu gốc!
-- Agent chuyên viên đề xuất: Có chìa khóa tạo file đề xuất, **không cần ra mạng** $\rightarrow$ Tập trung sâu vào chuyên môn nội bộ!
+**Quan sát:**
+- **Three.js** là thư viện vẽ hình 3D trên trang web, **GSAP** là thư viện tạo chuyển động mượt. Anh chị không cần biết code, chỉ cần gọi đúng tên để Claude chọn đúng đồ nghề.
+- Claude tạo một file HTML. Mở bằng trình duyệt sẽ thấy một văn phòng 3D, mỗi agent là một nhân vật dễ thương có bảng tên riêng, đang làm việc và chuyển giao kết quả cho nhau.
+- File tải thư viện 3D từ mạng nên máy cần có internet khi mở. Chưa ưng thì gõ tiếp yêu cầu chỉnh (đổi màu, thêm nhân vật, đổi cách di chuyển...).
+
 </details>
 
 ---
 
-## PHẦN C. SKILL VÀ AGENT KHÁC NHAU CHỖ NÀO & CHO ĐỘI NGŨ PHỐI HỢP
+## PHẦN C. SKILL VÀ AGENT KHÁC NHAU CHỖ NÀO
 
 ### C.1. Lý thuyết: Bảng so sánh 3 tầng "Cốt tử"
 
@@ -396,137 +418,9 @@ Hãy nhìn vào bảng quy chiếu 3 tầng dưới đây để ghi nhớ trọn
 
 ---
 
-### C.2. Cho đội ngũ phối hợp: Nối chuỗi & Chạy song song
+## PHẦN D. THƯỚC ĐO CHỌN VIỆC & BỆ PHÓNG SANG BUỔI 6
 
-Bây giờ anh chị đóng vai trò là **Trưởng phòng / Sếp điều phối**. Sếp không tự gõ máy làm việc từ đầu tới cuối, mà sếp điều phối 2 nhân viên phối hợp với nhau theo 2 mô hình:
-
-```
-1. MÔ HÌNH NỐI CHUỖI (Tuần tự - Dây chuyền sản xuất):
-   Agent 1 (Nghiên cứu) làm xong  ──►  Lưu file kết quả  ──►  Agent 2 (Đề xuất) đọc vào làm tiếp
-
-2. MÔ HÌNH CHẠY SONG SONG (Độc lập cùng lúc):
-   Agent 1 nghiên cứu thị trường VN (Phòng riêng 1)  ──┐
-                                                      ├──► Sếp gom lại thành 1 báo cáo tổng hợp
-   Agent 2 nghiên cứu thị trường QT (Phòng riêng 2)  ──┘
-```
-
-- **Quy tắc chọn mô hình:**
-  - Nếu việc sau phải **chờ** kết quả của việc trước $\rightarrow$ Chọn **Nối chuỗi (Tuần tự)**.
-  - Nếu các việc **hoàn toàn độc lập** với nhau $\rightarrow$ Chọn **Chạy song song** để tiết kiệm thời gian!
-
----
-
-#### Bước 6: Phối hợp Nối chuỗi (Nghiên cứu đối thủ $\rightarrow$ Lập đề xuất hành động)
-
-<details>
-<summary><b>Thao tác thực hành Bước 6: Phối hợp dây chuyền</b> (bấm để mở)</summary>
-
-**Gõ câu lệnh điều phối sau vào Claude:**
-
-```text
-Làm lần lượt hai bước theo quy trình nối chuỗi giữa 2 agent, xong bước 1 mới sang bước 2:
-
-- Bước 1: Nhờ agent nghiên cứu đối thủ tìm giúp tôi 3 đối thủ lớn trong ngành phần mềm ERP/CRM doanh nghiệp tại Việt Nam (ví dụ Bravo, Misa, Fast) và điểm mạnh nhất của họ. Lưu bản tóm tắt vào file "03_output/nghien-cuu-doi-thu.md".
-- Bước 2: Sau khi có file đó, nhờ agent chuyên viên đề xuất đọc file "03_output/nghien-cuu-doi-thu.md" và soạn cho tôi một bản đề xuất 3 hành động cụ thể để công ty NovaTech cạnh tranh lại với họ, lưu kết quả vào "03_output/de-xuat-chien-luoc.md".
-```
-
-**Quan sát cách AI làm việc:**
-1. Claude gọi agent nghiên cứu đối thủ vào phòng riêng tra cứu web. Màn hình chính của anh chị chỉ thấy thông báo gọn gàng, không bị ngập rác thông tin.
-2. File `03_output/nghien-cuu-doi-thu.md` xuất hiện.
-3. Ngay lập tức, agent chuyên viên đề xuất được điều động vào đọc file nghiên cứu đó và hoàn thiện bản đề xuất chiến lược sắc sảo tại `03_output/de-xuat-chien-luoc.md`!
-</details>
-
----
-
-#### Bước 7: Phối hợp Chạy song song (Nghiên cứu 2 thị trường cùng lúc)
-
-<details>
-<summary><b>Thao tác thực hành Bước 7: Điều phối 2 trợ lý chạy song song</b> (bấm để mở)</summary>
-
-**Gõ câu lệnh sau vào Claude:**
-
-```text
-Dùng agent nghiên cứu đối thủ tìm giúp tôi các thương hiệu cùng ngành đang bán chạy trên thị trường.
-
-Chạy song song 2 trợ lý cùng lúc:
-- Trợ lý 1: nghiên cứu ở thị trường Việt Nam
-- Trợ lý 2: nghiên cứu ở thị trường quốc tế
-Mỗi trợ lý làm việc độc lập rồi mang bản tóm tắt về cho tôi nhé.
-```
-
-**Quan sát hiện tượng:**
-- Claude mở đồng thời 2 phòng làm việc riêng biệt. Cả 2 trợ lý cùng cào dữ liệu và tổng hợp độc lập, thời gian hoàn thành nhanh gấp đôi so với làm lần lượt từng việc!
-</details>
-
----
-
-### C.3. Tuyển agent chuyên môn có sẵn từ cộng đồng & đặt ở cấp global
-
-**Lý thuyết:** Tự viết từng agent thì mất công. Cộng đồng đã soạn sẵn rất nhiều "hồ sơ nhân sự" mẫu, ví như **một công ty cung ứng nhân sự**: mình chọn đúng người, rồi "đào tạo lại" cho hợp với công ty mình.
-
-- **agency-agents** (`msitarzewski/agency-agents` trên GitHub, giấy phép MIT, rất phổ biến) là thư viện hơn 200 file agent chia theo phòng ban: kỹ thuật, thiết kế, marketing, bán hàng, tài chính, quản lý dự án, chăm sóc khách hàng...
-- Mỗi agent là một file markdown: phần đầu khai báo tên, mô tả (khi nào gọi), phần thân ghi vai trò, nhiệm vụ, quy tắc, quy trình làm việc. Bản gốc viết bằng tiếng Anh và chưa biết gì về công ty anh chị, nên cần Claude **đọc, chọn lọc và chỉnh lại**.
-- **Cấp project vs cấp global:** agent đặt trong `.claude/agents/` của thư mục dự án chỉ dùng trong dự án đó; đặt trong `~/.claude/agents/` (Windows: `C:\Users\<tên>\.claude\agents\`) thì **mọi dự án** đều gọi được. Tương tự, `~/.claude/CLAUDE.md` là nội quy chung áp dụng cho mọi dự án.
-
-#### Bước 8: Xem thư viện agent mẫu
-
-<details>
-<summary><b>Thao tác thực hành Bước 8: Link thư viện agency-agents</b> (bấm để mở)</summary>
-
-```text
-https://github.com/msitarzewski/agency-agents
-```
-
-</details>
-
-#### Bước 9: Nhờ Claude đọc kỹ, hỏi lại và đề xuất bộ agent phù hợp
-
-<details>
-<summary><b>Thao tác thực hành Bước 9: Đề xuất & chỉnh bộ agent cấp global</b> (bấm để mở)</summary>
-
-```text
-https://github.com/msitarzewski/agency-agents
-Hãy đọc kỹ project này cho tôi, tôi cần cấu hình vài bạn agent chuyên môn để làm các công việc hằng ngày cho tôi, Hãy dựa vào CLAUDE.md của tôi, và các lịch sử memory tương tác hằng ngày của tôi, có thể hỏi tôi thêm về chuyên môn, rồi bạn sẽ đề xuất giúp tôi nên dùng các agent nào, và sẽ chỉnh sửa lại như thế nào cho phù hợp với công việc của tôi. Bộ agent này sẽ đặt ở cấp global nên cần làm kỹ, hỏi rõ tôi nhé
-```
-
-**Diễn biến:**
-1. Claude đọc thư viện, đọc `CLAUDE.md` và memory của anh chị để hiểu công việc hằng ngày.
-2. Claude **hỏi lại** về chuyên môn, việc lặp lại, mức độ tự động mong muốn. Trả lời càng cụ thể, bộ agent càng sát.
-3. Claude đề xuất danh sách agent nên dùng và cách chỉnh (dịch sang tiếng Việt, bỏ phần thừa, thêm quy tắc công ty, khóa `tools:`). **Duyệt xong** mới cho Claude ghi vào `~/.claude/agents/`.
-
-</details>
-
-> [!WARNING]
-> **Agent tải từ mạng là "lời dặn" cho Claude:** file agent không phải phần mềm, nhưng nó điều khiển cách Claude làm việc. Trước khi cài, nhờ Claude soát nội dung có câu lệnh lạ không (ví dụ gửi dữ liệu ra ngoài, xóa file), và kiểm tra dòng `tools:` chỉ cấp đúng quyền cần thiết. Agent cấp global ảnh hưởng tới mọi dự án nên càng phải duyệt kỹ.
-
-#### Bước 10: Dặn Claude ưu tiên dùng agent chuyên biệt (ghi vào CLAUDE.md global)
-
-<details>
-<summary><b>Thao tác thực hành Bước 10: Quy tắc ưu tiên agent chuyên biệt</b> (bấm để mở)</summary>
-
-```text
-Tôi đã có các agent chuyên biệt, ở các tác vụ chuyên môn và cần thiết thì hãy dùng các agent chuyên biệt nếu có, trừ khi không có thì mới dùng các agent có sẵn của claude. Thêm quy tắc này vào CLAUDE.md cấp global cho tôi luôn
-```
-
-**Quan sát:** Claude thêm quy tắc vào `~/.claude/CLAUDE.md`. Từ đó ở mọi dự án, khi gặp việc chuyên môn Claude sẽ tự giao cho agent chuyên biệt phù hợp, chỉ khi không có mới dùng agent mặc định của Claude.
-
-</details>
-
----
-
-## PHẦN D. KINH TẾ HỌC TOKEN, THƯỚC ĐO CHỌN VIỆC & BỆ PHÓNG SANG BUỔI 6
-
-### D.1. Bản chất Token & Quản lý chi phí cho dân văn phòng
-
-- **Token là gì?** Token chính là "tiền công" anh chị trả cho AI. Mỗi chữ, mỗi dấu câu máy đọc hoặc viết ra đều được tính thành token.
-- **Tiếng Việt tốn token hơn tiếng Anh:** Do đặc thù dấu thanh (sắc, huyền, hỏi, ngã, nặng), một từ tiếng Việt có dấu có thể bị chia thành 2-3 token. Vì vậy, việc để phiên chat bị "ngập rác dữ liệu" sẽ làm hóa đơn chi phí tăng vọt một cách vô ích.
-- **Hai công cụ thực chiến cần nhớ:**
-  - **Lệnh `/context`:** Gõ `/context` vào Claude Code để nhìn "kim xăng" dung lượng. Nó cho biết anh chị đã dùng hết bao nhiêu % bộ nhớ của cuộc trò chuyện.
-  - **Lệnh `/compact`:** Khi phiên làm việc đã quá dài (trên 60%), gõ `/compact`. Claude sẽ tự động tóm tắt nén toàn bộ lịch sử trò chuyện lại, giữ nguyên các quyết định và kết luận quan trọng, nhưng giải phóng sạch sẽ bộ nhớ để tiếp tục làm việc nhanh như mới!
-
----
-
-### D.2. Thước đo chọn việc: Khi nào dùng công cụ gì?
+### D.1. Thước đo chọn việc: Khi nào dùng công cụ gì?
 
 Để không bao giờ bị bối rối trong công việc hàng ngày, anh chị hãy đối chiếu nhanh với **Thước đo 3 mức**:
 
@@ -545,7 +439,7 @@ MỨC 3: Dự án lớn chuỗi giá trị khép kín (End-to-End Workflow)
 
 ---
 
-### D.3. Nghiệm thu Buổi 5: Danh mục kiểm tra thành phẩm mang về
+### D.2. Nghiệm thu Buổi 5: Danh mục kiểm tra thành phẩm mang về
 
 Trước khi đóng máy kết thúc Buổi 5, anh chị hãy kiểm tra lại toàn bộ tài sản đã tạo ra trên máy tính:
 
@@ -553,23 +447,17 @@ Trước khi đóng máy kết thúc Buổi 5, anh chị hãy kiểm tra lại t
 - [ ] Giải thích được Skill là gì bằng hình ảnh "Tờ quy trình dán trên tường".
 - [ ] Phân biệt được sự khác nhau cốt tử giữa Skill (*Cách làm*) và Agent (*Người làm kèm ổ khóa*).
 - [ ] Hiểu rõ vì sao dòng `tools:` trong Agent là ổ khóa bằng sắt bảo vệ dữ liệu công ty.
-- [ ] Nắm được nguyên tắc khi nào phối hợp **Nối chuỗi** (chờ nhau) và khi nào **Chạy song song** (độc lập).
-- [ ] Biết cách gõ `/context` để xem kim xăng bộ nhớ và `/compact` để dọn dẹp ngữ cảnh.
 
 #### Về sản phẩm thực tế trong thư mục `demo-files/buoi-05/`:
 - [ ] **Sản phẩm 1:** 01 Skill chuẩn hóa `.claude/skills/dong-goi-tai-lieu-chuan/SKILL.md` tạo file Word đúng logo và màu nhận diện CES Global.
 - [ ] **Sản phẩm 2:** 01 file Word giới thiệu dịch vụ NovaTech được tạo tự động bằng Skill lưu trong `03_output/`.
-- [ ] **Sản phẩm 3:** 02 Agent biên chế chính thức:
-  - Agent nghiên cứu đối thủ trong `.claude/agents/` (Chỉ đọc & tra web, khóa quyền ghi sửa file).
-  - Agent chuyên viên đề xuất trong `.claude/agents/` (Chỉ đọc & ghi file nội bộ, không ra mạng).
-- [ ] **Sản phẩm 4:** 02 file kết quả phối hợp dây chuyền thành công:
-  - `03_output/nghien-cuu-doi-thu.md` (Báo cáo nghiên cứu 3 đối thủ).
-  - `03_output/de-xuat-chien-luoc.md` (Phương án hành động cạnh tranh).
+- [ ] **Sản phẩm 3:** 3-5 agent lấy từ thư viện agency-agents, đã chỉnh cho hợp công việc, nằm trong `.claude/agents/` của project (dòng `tools:` chỉ cấp đúng quyền cần thiết).
+- [ ] **Sản phẩm 4:** 01 sơ đồ HTML có animation mô tả cách các agent phối hợp + 01 mô hình văn phòng agent 3D (HTML, Three.js, GSAP), mỗi agent có tên riêng.
 - [ ] **Sản phẩm 5:** Skill SlideFly cài cấp project trong `.claude/skills/slidefly/` + 01 bộ slide HTML tạo bằng `/slidefly`.
 
 ---
 
-### D.4. Cầu nối sang Buổi 6: Làm video giới thiệu và landing page doanh nghiệp
+### D.3. Cầu nối sang Buổi 6: Làm video giới thiệu và landing page doanh nghiệp
 
 - **Chúc mừng anh chị đã hoàn thành Buổi 5!** Hôm nay anh chị đã sở hữu trọn vẹn cả quy trình chuẩn (Skill) và đội ngũ nhân sự chuyên trách có phân quyền (Agent).
 - **Ở Buổi 6:** Chúng ta dùng chính những năng lực đó để tự làm 2 sản phẩm truyền thông cho công ty:
