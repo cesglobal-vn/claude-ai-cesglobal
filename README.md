@@ -36,8 +36,9 @@ claude-ai/
 ├── index.html                      # Trang gốc GitHub Pages, tự chuyển sang workbook.html
 ├── workbook.html                   # Tab "Bài học": workbook tương tác 6 buổi (mở bằng trình duyệt)
 ├── prompts.html                    # Tab "Prompt": toàn bộ prompt theo buổi, mã B1-03 = buổi 1, prompt thứ 3
+├── slides.html                     # Tab "Slide": trang chọn slide 6 buổi
 ├── slides/
-│   ├── buoi-1.html                 # Tab "Slide": slide buổi 1 tông màu Claude, prompt có nút Sao chép
+│   ├── buoi-1.html ... buoi-6.html # Slide từng buổi, giao diện sáng tông Claude, prompt có nút Sao chép
 │   └── slide-buoi-01.html          # Slide buổi 01 bản cũ
 ├── _nguon/                         # Nguồn dựng tab Prompt và Slide, chỉ có ở máy giảng viên (xem mục "Dựng lại web")
 ├── docs/
@@ -82,7 +83,7 @@ python _nguon/build_trang_prompt_va_menu.py
 ```
 
 - Prompt chỉ có một nguồn là `workbook.html`. Mã prompt tự đánh theo thứ tự xuất hiện trong buổi; xem danh sách mã: `python _nguon/doc_prompt_tu_workbook.py`.
-- Slide buổi N viết ở `_nguon/slides-buoi-0N.md` (cú pháp giống web workshop khóa 07: `--- cover`, `--- section | NHÃN`, `kick:`, `# tiêu đề`, `- `, `1. `, `| bảng |`, `+ thẻ | mô tả`, `!note`, `!warn`, `!fig hinh.svg`, `!prompt B1-03 | ghi chú`).
+- `build_slides.py` dựng `slides/buoi-N.html` và trang chọn `slides.html`. Slide buổi N viết ở `_nguon/slides-buoi-0N.md` (cú pháp giống web workshop khóa 07: `--- cover`, `--- section | NHÃN`, `kick:`, `# tiêu đề`, `- `, `1. `, `| bảng |`, `+ thẻ | mô tả`, `!note`, `!warn`, `!fig hinh.svg`, `!prompt B1-03 | ghi chú`).
 - `build_trang_prompt_va_menu.py` chèn menu và nút "Mở slide buổi N" vào `workbook.html` giữa các dấu `<!-- web-menu:... -->`, chạy lại không bị lặp.
 - Hình minh họa (`_nguon/hinh/`) và logo (`_nguon/logo/`: ngôi sao Claude, logo CES) nhúng thẳng vào file slide.
 
