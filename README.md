@@ -34,9 +34,12 @@ claude-ai/
 ├── buoi-05-dong-goi-skill-va-tao-agent-chuyen-vai-tu-dong.md             # Giáo án buổi 05
 ├── buoi-06-lam-video-gioi-thieu-va-landing-page-doanh-nghiep-bang-claude.md # Giáo án buổi 06
 ├── index.html                      # Trang gốc GitHub Pages, tự chuyển sang workbook.html
-├── workbook.html                   # Workbook tương tác buổi 01 (mở bằng trình duyệt)
+├── workbook.html                   # Tab "Bài học": workbook tương tác 6 buổi (mở bằng trình duyệt)
+├── prompts.html                    # Tab "Prompt": toàn bộ prompt theo buổi, mã B1-03 = buổi 1, prompt thứ 3
 ├── slides/
-│   └── slide-buoi-01.html          # Slide trình chiếu buổi 01 (mở bằng trình duyệt)
+│   ├── buoi-1.html                 # Tab "Slide": slide buổi 1 tông màu Claude, prompt có nút Sao chép
+│   └── slide-buoi-01.html          # Slide buổi 01 bản cũ
+├── _nguon/                         # Nguồn dựng tab Prompt và Slide, chỉ có ở máy giảng viên (xem mục "Dựng lại web")
 ├── docs/
 │   ├── khung-chuong-trinh-6-buoi.md # Khung chương trình đầy đủ 6 buổi
 │   └── course-outline-source.md     # Bản outline nguồn (tham chiếu khi soạn bài)
@@ -66,6 +69,22 @@ claude-ai/
 - Dùng [`slides/slide-buoi-01.html`](slides/slide-buoi-01.html) để **trình chiếu tại lớp**: mở bằng trình duyệt và chiếu toàn màn hình.
 - Dùng [`docs/khung-chuong-trinh-6-buoi.md`](docs/khung-chuong-trinh-6-buoi.md) để nắm mạch năng lực xuyên suốt 6 buổi và sản phẩm đầu ra từng buổi.
 - File demo trong `demo-files/buoi-01/` dùng để phát cho học viên chưa mang dữ liệu thật.
+
+---
+
+## Dựng lại web (Bài học | Prompt | Slide)
+
+Chạy ở thư mục gốc khóa, sau mỗi lần sửa `workbook.html` hoặc file slide:
+
+```
+python _nguon/build_slides.py
+python _nguon/build_trang_prompt_va_menu.py
+```
+
+- Prompt chỉ có một nguồn là `workbook.html`. Mã prompt tự đánh theo thứ tự xuất hiện trong buổi; xem danh sách mã: `python _nguon/doc_prompt_tu_workbook.py`.
+- Slide buổi N viết ở `_nguon/slides-buoi-0N.md` (cú pháp giống web workshop khóa 07: `--- cover`, `--- section | NHÃN`, `kick:`, `# tiêu đề`, `- `, `1. `, `| bảng |`, `+ thẻ | mô tả`, `!note`, `!warn`, `!fig hinh.svg`, `!prompt B1-03 | ghi chú`).
+- `build_trang_prompt_va_menu.py` chèn menu và nút "Mở slide buổi N" vào `workbook.html` giữa các dấu `<!-- web-menu:... -->`, chạy lại không bị lặp.
+- Hình minh họa (`_nguon/hinh/`) và logo (`_nguon/logo/`: ngôi sao Claude, logo CES) nhúng thẳng vào file slide.
 
 ---
 

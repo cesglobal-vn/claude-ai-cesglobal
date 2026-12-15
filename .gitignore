@@ -29,3 +29,6 @@ docs/deployment-guide.md
 .claude/
 .agents/
 
+
+# Nguồn dựng slide / trang prompt (chỉ dùng local, chỉ đưa lên bản đã dựng)
+_nguon/
